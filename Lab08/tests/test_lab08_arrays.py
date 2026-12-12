@@ -23,10 +23,10 @@ def test_cpm_with_3rows_and_2cols():
     assert cpm(x)== pytest.approx(expected) 
 
 def test_most_variable_gene_before_and_after():
-    counts = np.loadtxt(
+    counts = np.genfromtxt(
             "data/counts_matrix.csv",
             delimiter=",",
-            skiprows=1,
+            skip_header=1,
             usecols=range(1, 7)
         )
 
