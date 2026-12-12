@@ -34,13 +34,8 @@ def zscore_rows(x: np.ndarray) -> np.ndarray:
     np.divide(x - means, stds, out=out, where=stds > 0)
     return out
 
-z = zscore_rows(np.array([[1.0, 2.0, 3.0], [5.0, 5.0, 5.0]]))
-print(z[0])  # Should print approximately [-1.2247449, 0.0, 1.2247449]
-
-
 def top_variable(x: np.ndarray, n: int) -> np.ndarray:
     """Indices of the n rows with the highest variance, most variable first."""
     x = np.asarray(x, dtype=float)
     variances = x.var(axis=1)
     return np.argsort(variances, kind="stable")[::-1][:n]
-
