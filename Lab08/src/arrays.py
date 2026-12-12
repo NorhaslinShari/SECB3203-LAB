@@ -36,4 +36,7 @@ def zscore_rows(x: np.ndarray) -> np.ndarray:
 
 def top_variable(x: np.ndarray, n: int) -> np.ndarray:
     """Indices of the n rows with the highest variance, most variable first."""
-    raise NotImplementedError("TODO: implement top_variable")
+    x = np.asarray(x, dtype=float)
+    variances = x.var(axis=1)
+    return np.argsort(variances, kind="stable")[::-1][:n]
+
