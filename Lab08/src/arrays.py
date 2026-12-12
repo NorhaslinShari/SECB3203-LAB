@@ -7,9 +7,8 @@ def cpm(counts: np.ndarray) -> np.ndarray:
     counts = np.asarray(counts, dtype=float)
     library = counts.sum(axis=0)
     if np.any(library == 0):
-        raise ValueError("A samples has zero total counts.")
+        raise ValueError("A sample has zero total counts.")
     return counts / library * 1_000_000
-
 
 
 def log2p(x: np.ndarray, pseudocount: float = 1.0) -> np.ndarray:
