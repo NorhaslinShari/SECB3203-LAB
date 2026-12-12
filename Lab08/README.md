@@ -19,3 +19,5 @@ Student: NORHASLIN BINTI SHARI, A24CS0149
 
 ## Notes
 All data are synthetic. Write here which gene is the most variable before and after log2p(cpm(counts)).
+Before: gene_I (index 8 + 1 = 9)
+After: gene_C (index 2 + 1 = 3)
