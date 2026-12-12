@@ -8,22 +8,33 @@
 - Matric no: A24CS0149
 - Group ID: n/a
 - AI level: 1
-- Tools cited: <UTM format, e.g. OpenAI (2026). ChatGPT (GPT-5). Retrieved 12 October 2026 from https://chat.openai.com>
+- Tools cited: Microsoft Copilot (GPT-5 Chat Model). Accessed 12 December 2026. Available at: https://copilot.microsoft.com/  
 
 ## Declaration (tick exactly one)
 
 - [ ] NIL RETURN: I did not use any generative AI tool for this assessment.
-- [ ] I used AI. Every interaction that influenced my work is logged below. The log is true and complete.
+- [/] I used AI. Every interaction that influenced my work is logged below. The log is true and complete.
 
 ## Entry 1
 
-- Date: <Date and time of the interaction>
-- Tool: <Tool name, version, access date and URL (UTM citation format)>
-- Purpose: <One of: explain, hint, review, debug, generate-code, generate-text, tests-plan, other>
-- Prompt: <The exact prompt you typed (paste it)>
-- Output: <What the AI gave back, in 1 to 3 lines (attach the full text if you used it)>
-- Verified by: <How you checked it: ran pytest, read the docs, compared with data, asked lecturer>
-- My change: <What you accepted, rejected or rewrote, and why>
-- Used in: <File and function, or report section, where it ended up (or 'not used')>
+- Date: 12 December 2026 (8:47 PM)
+- Tool: Microsoft Copilot (GPT-5 Chat Model). Accessed 12 December 2026. Available at: https://copilot.microsoft.com/  
+- Purpose: hint, code
+- Prompt: which command i should use to read counts_matrix.csv
+- Output: Python code
+import numpy as np
+ 
+counts = np.loadtxt(
+    "data/counts_matrix.csv",
+    delimiter=",",
+    skiprows=1,
+    usecols=range(1, 7)
+)
+ 
+print(counts)
+- Verified by: i ran pytest, compared with data, try run in arrays.py file first and check if the output match with the real answer i trace
+- My change: i follow what ai suggest, which is use load.txt to read csv file
+- Used in: test_lab08_arrays.py and arrays.py
 
-<!-- Copy the whole 'Entry' block for each extra interaction: ## Entry 2, ## Entry 3 ... -->
+
+
