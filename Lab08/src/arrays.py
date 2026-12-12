@@ -38,4 +38,4 @@ def top_variable(x: np.ndarray, n: int) -> np.ndarray:
     """Indices of the n rows with the highest variance, most variable first."""
     x = np.asarray(x, dtype=float)
     variances = x.var(axis=1)
-    return np.argsort(variances, kind="stable")[::-1][:n]
+    return np.argsort(-variances, kind="stable")[:n]
