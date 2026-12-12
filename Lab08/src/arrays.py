@@ -28,10 +28,14 @@ def zscore_rows(x: np.ndarray) -> np.ndarray:
     """
     x = np.asarray(x, dtype=float)
     means = x.mean(axis=1, keepdims=True)
-    stds = x.std(axis=1, keepdims=True)
+    stds = x.std(axis=1, keepdims=True, ddof=0)
+    
     out = np.zeros_like(x)
     np.divide(x - means, stds, out=out, where=stds > 0)
     return out
+
+z = zscore_rows(np.array([[1.0, 2.0, 3.0], [5.0, 5.0, 5.0]]))
+print(z[0])  # Should print approximately [-1.2247449, 0.0, 1.2247449]
 
 
 def top_variable(x: np.ndarray, n: int) -> np.ndarray:
