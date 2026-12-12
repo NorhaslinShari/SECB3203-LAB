@@ -3,11 +3,11 @@
 <!-- SECB3203 prompt log. Policy: PROPOSED - for approval by the SECB3203 course team before circulation to students. Fill in, then run: python tools/check_ai_log.py AI_USE_LOG.md --assessment <key> -->
 
 - Course: SECB3203
-- Assessment: <e.g. Lab 4>
-- Student name: <full name>
-- Matric no: <matric>
-- Group ID: <group work only, else n/a>
-- AI level: <0, 1 or 2 - see the assessment brief>
+- Assessment: Lab 8
+- Student name: NORHASLIN BINTI SHARI
+- Matric no: A24CS0149
+- Group ID: n/a
+- AI level: 1
 - Tools cited: <UTM format, e.g. OpenAI (2026). ChatGPT (GPT-5). Retrieved 12 October 2026 from https://chat.openai.com>
 
 ## Declaration (tick exactly one)
