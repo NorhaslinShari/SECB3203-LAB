@@ -11,7 +11,6 @@ def _axes(ax):
         _, ax = plt.subplots()
     return ax
 
-
 def plot_gc_histogram(values, ax=None):
     """Histogram of GC percentage values."""
     ax = _axes(ax)
@@ -21,7 +20,6 @@ def plot_gc_histogram(values, ax=None):
     ax.set_title("GC content distribution")
     return ax
  
-
 def plot_group_scatter(df, x: str, y: str, group: str, ax=None):
     """Scatter plot of two columns, one colour per group, with a legend."""
     ax = _axes(ax)
