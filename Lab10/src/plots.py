@@ -48,4 +48,4 @@ def save_figure(fig, path, dpi: int = 300) -> Path:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=dpi, bbox_inches="tight")
-    return path
+    return path 
