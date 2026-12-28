@@ -1,6 +1,6 @@
 # SECB3203 Lab 10 - Visualization
 
-Student: <name, matric no>
+Student: NORHASLIN BINTI SHARI, A24CS0149
 
 ## Setup
     python -m venv .venv
@@ -20,4 +20,4 @@ Student: <name, matric no>
 - `AI_USE_LOG.md` : my AI prompt log (or nil return)
 
 ## Notes
-All data are synthetic. Write here one thing you changed after looking at your own figure.
+All data are synthetic. Checked gc_hist.png to confirm bin edges and axis labels (GC content (%) and record counts) clearly show the distribution without extra figures.
