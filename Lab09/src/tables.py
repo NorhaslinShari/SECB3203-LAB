@@ -13,7 +13,6 @@ def load_expression(path) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
-
 def validate_table(df: pd.DataFrame) -> list[str]:
     """Return human-readable problems; an empty list means the table is clean."""
     issues: list[str] = []
