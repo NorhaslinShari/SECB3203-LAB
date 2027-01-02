@@ -48,7 +48,7 @@ def find_orfs(seq: str, min_aa: int = 30) -> list[tuple[int, int, str]]:
     amino acids are reported.
     """
     forward = Seq(seq.upper())  
-    orfs: list[tuple[int, int, int, str]] = []
+    orfs: list[tuple[int, int, str]] = []
     for strand, strand_seq in (
         (1, forward),
         (-1, forward.reverse_complement()), ):
