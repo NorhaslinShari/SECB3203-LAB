@@ -15,7 +15,7 @@ def read_records(path, fmt: str = "fasta") -> list:
 def translate_record(record, to_stop: bool = True) -> str:
     """Translate a record; trailing bases that do not fill a codon are ignored."""
     seq = str(record.seq)
-    seq = seq[: len(seq) // 3 * 3]  # truncate to multiple of 3
+    seq = seq[: len(seq) // 3 * 3]  #truncate to multiple of 3
     return str(Seq(seq).translate(to_stop=to_stop))
 
 
