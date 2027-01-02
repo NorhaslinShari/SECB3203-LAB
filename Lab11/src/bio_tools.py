@@ -29,7 +29,7 @@ def gc_table(records) -> list[dict]:
 def pairwise_score(a: str, b: str, mode: str = "global") -> float:
     """Alignment score with match +2, mismatch -1, gap open -2, gap extend -0.5."""
     if mode not in ("global", "local"):
-        raise ValueError(f"mode must be 'global' or 'local'")
+        raise ValueError("mode must be 'global' or 'local'")
     aligner = PairwiseAligner()
     aligner.mode = mode
     aligner.match_score = 2.0
@@ -79,6 +79,6 @@ def filter_fastq(in_path, out_path, min_mean_q: float = 20.0) -> int:
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     SeqIO.write(kept, out_path, "fastq")
-    
+
     return len(kept)
-    
+
