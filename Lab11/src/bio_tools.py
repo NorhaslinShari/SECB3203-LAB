@@ -52,7 +52,7 @@ def find_orfs(seq: str, min_aa: int = 30) -> list[tuple[int, int, str]]:
     for strand, strand_seq in (
         (1, forward),
         (-1, forward.reverse_complement()), ):
-        
+
         s = str(strand_seq)
         for frame in range(3):
             usable = len(s) - (len(s) - frame) % 3
@@ -75,8 +75,10 @@ def filter_fastq(in_path, out_path, min_mean_q: float = 20.0) -> int:
     kept = [ 
         rec for rec in SeqIO.parse(in_path, "fastq")
         if sum(rec.letter_annotations["phred_quality"]) / len(rec) >= min_mean_q ]
+    
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     SeqIO.write(kept, out_path, "fastq")
+    
     return len(kept)
     
