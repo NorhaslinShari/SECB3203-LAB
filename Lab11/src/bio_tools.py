@@ -47,12 +47,12 @@ def find_orfs(seq: str, min_aa: int = 30) -> list[tuple[int, int, str]]:
     strand -1). Only ORFs that end in a stop codon and have at least min_aa
     amino acids are reported.
     """
-    forward = Seq(seq.upper()) 
+    forward = Seq(seq.upper())  
     orfs: list[tuple[int, int, int, str]] = []
     for strand, strand_seq in (
         (1, forward),
-        (-1, forward.reverse_complement()),
-    ):
+        (-1, forward.reverse_complement()), ):
+        
         s = str(strand_seq)
         for frame in range(3):
             usable = len(s) - (len(s) - frame) % 3
